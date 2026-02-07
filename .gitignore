@@ -1,0 +1,6 @@
+.DS-stroe
+Thums.db
+.vscode/
+.idea/
+.emv
+assets/player/*.*
